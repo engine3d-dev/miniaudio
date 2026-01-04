@@ -18,9 +18,10 @@ class MiniaudioRecip(ConanFile):
     exports_sources = "CMakeLists.txt", "src/CMakeLists.txt"
 
     def build_requirements(self):
-        self.tool_requires("make/4.4.1")
-        self.tool_requires("cmake/3.27.1")
-        self.tool_requires("engine3d-cmake-utils/3.0")
+        # self.tool_requires("make/4.4.1")
+        self.tool_requires("ninja/1.13.2")
+        self.tool_requires("cmake/4.2.1")
+        self.tool_requires("engine3d-cmake-utils/4.0")
     
     # This is how exporting the sources work
     def export_sources(self):
