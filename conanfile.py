@@ -6,8 +6,8 @@ import os
 
 class MiniaudioRecip(ConanFile):
     name = "miniaudio"
-    version = "1.0"
-    package_type = "library"
+    version = "2.0"
+    package_type = "static-library"
     license = "Apache-2.0"
     homepage = "https://github.com/engine3d-dev/miniaudio"
 
